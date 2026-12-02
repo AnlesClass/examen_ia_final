@@ -1,6 +1,10 @@
+venv/
+.venv/
 __pycache__/
 *.pyc
 .env
-*.pt
 runs/
 dataset/
+
+*.pt
+!models/best.pt
